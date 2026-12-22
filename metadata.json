@@ -1,0 +1,6 @@
+{
+  "name": "Solver",
+  "description": "Розумний AI навчальний помічник із плаваючою кнопкою, OCR-розпізнаванням, перевіркою відповідей через Gemini та Exa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
